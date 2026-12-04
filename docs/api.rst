@@ -10,6 +10,7 @@ API reference
    ^^^^^^^^^^^
 
    .. autoclass:: pyte.Stream
+      :members: attach, detach, feed, select_other_charset
 
    pyte.ByteStream
    ^^^^^^^^^^^^^^^
